@@ -1,5 +1,27 @@
 # File List
 
+<details markdown="1">
+<summary>年次・月次まとめ</summary>
+
+- [2026年 年次まとめ](https://ponapon280.github.io/5chSummary/periodic/yearly/2026.html)
+
+> 月次まとめ
+>
+>  - [2026-12](https://ponapon280.github.io/5chSummary/periodic/monthly/2026-12.html)
+>  - [2026-11](https://ponapon280.github.io/5chSummary/periodic/monthly/2026-11.html)
+>  - [2026-10](https://ponapon280.github.io/5chSummary/periodic/monthly/2026-10.html)
+>  - [2026-09](https://ponapon280.github.io/5chSummary/periodic/monthly/2026-09.html)
+>  - [2026-08](https://ponapon280.github.io/5chSummary/periodic/monthly/2026-08.html)
+>  - [2026-07](https://ponapon280.github.io/5chSummary/periodic/monthly/2026-07.html)
+>  - [2026-06](https://ponapon280.github.io/5chSummary/periodic/monthly/2026-06.html)
+>  - [2026-05](https://ponapon280.github.io/5chSummary/periodic/monthly/2026-05.html)
+>  - [2026-04](https://ponapon280.github.io/5chSummary/periodic/monthly/2026-04.html)
+>  - [2026-03](https://ponapon280.github.io/5chSummary/periodic/monthly/2026-03.html)
+>  - [2026-02](https://ponapon280.github.io/5chSummary/periodic/monthly/2026-02.html)
+>  - [2026-01](https://ponapon280.github.io/5chSummary/periodic/monthly/2026-01.html)
+
+</details>
+
 [old file list 01](https://ponapon280.github.io/5chSummary/README_old_01.html)
 
 [old file list 02](https://ponapon280.github.io/5chSummary/README_old_02.html)
